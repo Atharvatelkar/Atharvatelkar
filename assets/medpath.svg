@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="184" viewBox="0 0 480 184" role="img" aria-labelledby="title desc">
+<title id="title">MedPath</title><desc id="desc">Medical education discovery, data management and admin workflows.</desc>
+<g font-family="Verdana,Arial,sans-serif">
+<rect x="1" y="1" width="478" height="182" rx="15" fill="#0B1628" stroke="#344258"/>
+<path d="M20 19 H57" stroke="#E8C77D" stroke-width="2"/>
+<text x="20" y="41" fill="#E8C77D" font-size="10.5" font-weight="bold" letter-spacing="1">EDUCATION PLATFORM</text>
+<text x="20" y="74" fill="#F4F1E9" font-size="25" font-weight="bold">MedPath</text>
+<path d="M 413 24 v 39 M 394 43 h 38 M 390 19 h 46 v 48 h -46 z" fill="none" stroke="#E8C77D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+<text x="20" y="103" fill="#B4C1D1" font-size="14">Medical education discovery, data</text>
+<text x="20" y="123" fill="#B4C1D1" font-size="14">management and admin workflows.</text>
+<path d="M20 140 H460" stroke="#2C3B50"/>
+<text x="20" y="160" fill="#E8C77D" font-size="10.5" font-weight="bold">FULL STACK  /  DATA  /  ADMIN</text>
+</g></svg>
