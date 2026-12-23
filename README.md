@@ -48,7 +48,8 @@ MedPath links to my portfolio edition. Swiggy Campus is an independent concept w
 </p>
 
 <p align="center">
-  <strong>Open to collaborating on education, mapping, and AI projects.</strong><br>
+  <strong>Think business. Build products. Create value.</strong><br>
+  Open to learning, building and collaborating.<br>
   <a href="https://github.com/Atharvatelkar?tab=repositories">Explore all repositories ↗</a>
 </p>
 
