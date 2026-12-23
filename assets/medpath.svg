@@ -1,16 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="184" viewBox="0 0 480 184" role="img" aria-labelledby="title desc">
-<title id="title">MedPath</title><desc id="desc">Medical education discovery, data management and admin workflows.</desc>
-<style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
-<g font-family="Verdana,Arial,sans-serif">
-<rect x="1" y="1" width="478" height="182" rx="15" fill="#0B1628" stroke="#344258"/>
-<path d="M20 19 H57" stroke="#E8C77D" stroke-width="2"/>
-<text x="20" y="41" fill="#E8C77D" font-size="10.5" font-weight="bold" letter-spacing="1">EDUCATION PLATFORM</text>
-<text x="20" y="74" fill="#F4F1E9" font-size="25" font-weight="bold">MedPath</text>
-<path d="M 413 24 v 39 M 394 43 h 38 M 390 19 h 46 v 48 h -46 z" fill="none" stroke="#E8C77D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
-<text x="20" y="103" fill="#B4C1D1" font-size="14">Medical education discovery, data</text>
-<text x="20" y="123" fill="#B4C1D1" font-size="14">management and admin workflows.</text>
-<path d="M20 140 H460" stroke="#2C3B50"/>
-<text x="20" y="160" fill="#E8C77D" font-size="10.5" font-weight="bold">FULL STACK  /  DATA  /  ADMIN</text>
-<circle class="motion" cx="448" cy="19" r="3" fill="#E8C77D"><animate attributeName="opacity" values=".3;1;.3" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
-<path class="motion" d="M20 141 H460" stroke="#E8C77D" stroke-width="2" stroke-dasharray="46 394" opacity=".72"><animate attributeName="stroke-dashoffset" values="0;-440" dur="6s" begin="0.0s" repeatCount="indefinite"/></path>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 480 228" width="480" height="228" role="img" aria-labelledby="title desc">
+<title id="title">MedPath</title><desc id="desc">Students compare medical colleges and check past NEET cutoffs to narrow their choices.</desc>
+<defs>
+  <radialGradient id="sky" cx="95%" cy="0%" r="80%">
+    <stop stop-color="#54e8ff" stop-opacity=".19"/><stop offset="1" stop-color="#201b52" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<style>@media (prefers-reduced-motion: reduce) { .motion { display:none } }</style>
+<rect width="480" height="220" rx="18" fill="#111132"/>
+<rect x="1" y="1" width="478" height="218" rx="17" fill="url(#sky)" stroke="#54e8ff" stroke-opacity=".42"/>
+<g font-family="Arial, sans-serif" fill="#fffaf6">
+<text x="24" y="35" font-size="13" letter-spacing="1" font-weight="bold" fill="#54e8ff">INDEPENDENT PROJECT</text>
+<text x="23" y="78" font-size="31" font-weight="bold" letter-spacing="-.7">MedPath</text>
+<g transform="translate(388 25)">
+<path class="motion" fill="#54e8ff" d="M-15 13h4V9h3v4h4v3h-4v4h-3v-4h-4zM66 46h3v-3h3v3h3v3h-3v3h-3v-3h-3z">
+<animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></path>
+<path fill="#54e8ff" opacity="1" d="M20 0h4v4h-4zM24 0h4v4h-4zM28 0h4v4h-4zM32 0h4v4h-4zM36 0h4v4h-4zM40 0h4v4h-4zM16 4h4v4h-4zM40 4h4v4h-4zM44 4h4v4h-4zM16 8h4v4h-4zM44 8h4v4h-4zM8 12h4v4h-4zM12 12h4v4h-4zM16 12h4v4h-4zM20 12h4v4h-4zM24 12h4v4h-4zM28 12h4v4h-4zM32 12h4v4h-4zM36 12h4v4h-4zM40 12h4v4h-4zM44 12h4v4h-4zM48 12h4v4h-4zM52 12h4v4h-4zM4 16h4v4h-4zM56 16h4v4h-4zM4 20h4v4h-4zM12 20h4v4h-4zM16 20h4v4h-4zM20 20h4v4h-4zM24 20h4v4h-4zM28 20h4v4h-4zM32 20h4v4h-4zM36 20h4v4h-4zM40 20h4v4h-4zM44 20h4v4h-4zM48 20h4v4h-4zM52 20h4v4h-4zM4 24h4v4h-4zM12 24h4v4h-4zM16 24h4v4h-4zM20 24h4v4h-4zM24 24h4v4h-4zM36 24h4v4h-4zM40 24h4v4h-4zM44 24h4v4h-4zM48 24h4v4h-4zM52 24h4v4h-4zM4 28h4v4h-4zM12 28h4v4h-4zM16 28h4v4h-4zM20 28h4v4h-4zM24 28h4v4h-4zM36 28h4v4h-4zM40 28h4v4h-4zM44 28h4v4h-4zM48 28h4v4h-4zM52 28h4v4h-4zM4 32h4v4h-4zM12 32h4v4h-4zM16 32h4v4h-4zM44 32h4v4h-4zM48 32h4v4h-4zM52 32h4v4h-4zM4 36h4v4h-4zM12 36h4v4h-4zM16 36h4v4h-4zM44 36h4v4h-4zM48 36h4v4h-4zM52 36h4v4h-4zM4 40h4v4h-4zM12 40h4v4h-4zM16 40h4v4h-4zM20 40h4v4h-4zM24 40h4v4h-4zM36 40h4v4h-4zM40 40h4v4h-4zM44 40h4v4h-4zM48 40h4v4h-4zM52 40h4v4h-4zM4 44h4v4h-4zM12 44h4v4h-4zM16 44h4v4h-4zM20 44h4v4h-4zM24 44h4v4h-4zM36 44h4v4h-4zM40 44h4v4h-4zM44 44h4v4h-4zM48 44h4v4h-4zM52 44h4v4h-4zM4 48h4v4h-4zM12 48h4v4h-4zM16 48h4v4h-4zM20 48h4v4h-4zM24 48h4v4h-4zM28 48h4v4h-4zM32 48h4v4h-4zM36 48h4v4h-4zM40 48h4v4h-4zM44 48h4v4h-4zM48 48h4v4h-4zM52 48h4v4h-4zM4 52h4v4h-4zM8 52h4v4h-4zM12 52h4v4h-4zM16 52h4v4h-4zM20 52h4v4h-4zM24 52h4v4h-4zM28 52h4v4h-4zM32 52h4v4h-4zM36 52h4v4h-4zM40 52h4v4h-4zM44 52h4v4h-4zM48 52h4v4h-4zM52 52h4v4h-4z"/>
+<path fill="#fff7ef" opacity="1" d="M20 4h4v4h-4zM24 4h4v4h-4zM28 4h4v4h-4zM32 4h4v4h-4zM36 4h4v4h-4zM20 8h4v4h-4zM8 16h4v4h-4zM12 16h4v4h-4zM16 16h4v4h-4zM20 16h4v4h-4zM24 16h4v4h-4zM28 16h4v4h-4zM32 16h4v4h-4zM36 16h4v4h-4zM40 16h4v4h-4zM44 16h4v4h-4zM48 16h4v4h-4zM52 16h4v4h-4zM8 20h4v4h-4zM8 24h4v4h-4zM28 24h4v4h-4zM32 24h4v4h-4zM8 28h4v4h-4zM28 28h4v4h-4zM32 28h4v4h-4zM8 32h4v4h-4zM20 32h4v4h-4zM24 32h4v4h-4zM28 32h4v4h-4zM32 32h4v4h-4zM36 32h4v4h-4zM40 32h4v4h-4zM8 36h4v4h-4zM20 36h4v4h-4zM24 36h4v4h-4zM28 36h4v4h-4zM32 36h4v4h-4zM36 36h4v4h-4zM40 36h4v4h-4zM8 40h4v4h-4zM28 40h4v4h-4zM32 40h4v4h-4zM8 44h4v4h-4zM28 44h4v4h-4zM32 44h4v4h-4zM8 48h4v4h-4z"/>
+<path fill="#54e8ff" opacity="0.55" d="M40 8h4v4h-4zM56 20h4v4h-4zM56 24h4v4h-4zM56 28h4v4h-4zM56 32h4v4h-4zM56 36h4v4h-4zM56 40h4v4h-4zM56 44h4v4h-4zM56 48h4v4h-4zM56 52h4v4h-4zM8 56h4v4h-4zM12 56h4v4h-4zM16 56h4v4h-4zM20 56h4v4h-4zM24 56h4v4h-4zM28 56h4v4h-4zM32 56h4v4h-4zM36 56h4v4h-4zM40 56h4v4h-4zM44 56h4v4h-4zM48 56h4v4h-4zM52 56h4v4h-4z"/>
+</g>
+<text x="24" y="121" font-size="19" fill="#deddf6">Students compare medical colleges and check</text>
+<text x="24" y="146" font-size="19" fill="#deddf6">past NEET cutoffs to narrow their choices.</text>
+<path stroke="#3b385f" d="M24 168H456"/>
+<text x="24" y="198" fill="#54e8ff" font-weight="bold" font-size="16" xml:space="preserve">TypeScript   /   MongoDB   /   Redis</text>
+<path d="M438 200l15-15m-13 0h13v13" fill="none" stroke="#54e8ff" stroke-width="2.5"/>
 </g></svg>

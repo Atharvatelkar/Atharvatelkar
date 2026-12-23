@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 480 228" width="480" height="228" role="img" aria-labelledby="title desc">
+<title id="title">University Discovery</title><desc id="desc">Students explore campuses on a map and compare universities side by side.</desc>
+<defs>
+  <radialGradient id="sky" cx="95%" cy="0%" r="80%">
+    <stop stop-color="#ff9ed1" stop-opacity=".19"/><stop offset="1" stop-color="#201b52" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<style>@media (prefers-reduced-motion: reduce) { .motion { display:none } }</style>
+<rect width="480" height="220" rx="18" fill="#111132"/>
+<rect x="1" y="1" width="478" height="218" rx="17" fill="url(#sky)" stroke="#ff9ed1" stroke-opacity=".42"/>
+<g font-family="Arial, sans-serif" fill="#fffaf6">
+<text x="24" y="35" font-size="13" letter-spacing="1" font-weight="bold" fill="#ff9ed1">INTERNSHIP  /  TEAM PROJECT</text>
+<text x="23" y="78" font-size="31" font-weight="bold" letter-spacing="-.7">University Discovery</text>
+<g transform="translate(388 25)">
+<path class="motion" fill="#ff9ed1" d="M-15 13h4V9h3v4h4v3h-4v4h-3v-4h-4zM66 46h3v-3h3v3h3v3h-3v3h-3v-3h-3z">
+<animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></path>
+<path fill="#ff9ed1" opacity="1" d="M24 0h4v4h-4zM28 0h4v4h-4zM32 0h4v4h-4zM36 0h4v4h-4zM16 4h4v4h-4zM20 4h4v4h-4zM40 4h4v4h-4zM44 4h4v4h-4zM8 8h4v4h-4zM12 8h4v4h-4zM48 8h4v4h-4zM52 8h4v4h-4zM0 12h4v4h-4zM4 12h4v4h-4zM56 12h4v4h-4zM60 12h4v4h-4zM8 24h4v4h-4zM28 24h4v4h-4zM48 24h4v4h-4zM8 28h4v4h-4zM28 28h4v4h-4zM48 28h4v4h-4zM8 32h4v4h-4zM28 32h4v4h-4zM48 32h4v4h-4zM8 36h4v4h-4zM28 36h4v4h-4zM48 36h4v4h-4zM8 40h4v4h-4zM28 40h4v4h-4zM48 40h4v4h-4zM8 44h4v4h-4zM28 44h4v4h-4zM48 44h4v4h-4zM4 48h4v4h-4zM8 48h4v4h-4zM12 48h4v4h-4zM16 48h4v4h-4zM20 48h4v4h-4zM24 48h4v4h-4zM28 48h4v4h-4zM32 48h4v4h-4zM36 48h4v4h-4zM40 48h4v4h-4zM44 48h4v4h-4zM48 48h4v4h-4zM52 48h4v4h-4zM56 48h4v4h-4z"/>
+<path fill="#fff7ef" opacity="1" d="M24 4h4v4h-4zM28 4h4v4h-4zM32 4h4v4h-4zM36 4h4v4h-4zM16 8h4v4h-4zM20 8h4v4h-4zM24 8h4v4h-4zM28 8h4v4h-4zM32 8h4v4h-4zM36 8h4v4h-4zM40 8h4v4h-4zM44 8h4v4h-4zM8 12h4v4h-4zM12 12h4v4h-4zM16 12h4v4h-4zM20 12h4v4h-4zM24 12h4v4h-4zM28 12h4v4h-4zM32 12h4v4h-4zM36 12h4v4h-4zM40 12h4v4h-4zM44 12h4v4h-4zM48 12h4v4h-4zM52 12h4v4h-4zM12 24h4v4h-4zM32 24h4v4h-4zM52 24h4v4h-4zM4 52h4v4h-4zM8 52h4v4h-4zM12 52h4v4h-4zM16 52h4v4h-4zM20 52h4v4h-4zM24 52h4v4h-4zM28 52h4v4h-4zM32 52h4v4h-4zM36 52h4v4h-4zM40 52h4v4h-4zM44 52h4v4h-4zM48 52h4v4h-4zM52 52h4v4h-4zM56 52h4v4h-4z"/>
+<path fill="#ff9ed1" opacity="0.55" d="M0 16h4v4h-4zM4 16h4v4h-4zM8 16h4v4h-4zM12 16h4v4h-4zM16 16h4v4h-4zM20 16h4v4h-4zM24 16h4v4h-4zM28 16h4v4h-4zM32 16h4v4h-4zM36 16h4v4h-4zM40 16h4v4h-4zM44 16h4v4h-4zM48 16h4v4h-4zM52 16h4v4h-4zM56 16h4v4h-4zM60 16h4v4h-4zM12 28h4v4h-4zM32 28h4v4h-4zM52 28h4v4h-4zM12 32h4v4h-4zM32 32h4v4h-4zM52 32h4v4h-4zM12 36h4v4h-4zM32 36h4v4h-4zM52 36h4v4h-4zM12 40h4v4h-4zM32 40h4v4h-4zM52 40h4v4h-4zM12 44h4v4h-4zM32 44h4v4h-4zM52 44h4v4h-4zM0 56h4v4h-4zM4 56h4v4h-4zM8 56h4v4h-4zM12 56h4v4h-4zM16 56h4v4h-4zM20 56h4v4h-4zM24 56h4v4h-4zM28 56h4v4h-4zM32 56h4v4h-4zM36 56h4v4h-4zM40 56h4v4h-4zM44 56h4v4h-4zM48 56h4v4h-4zM52 56h4v4h-4zM56 56h4v4h-4zM60 56h4v4h-4z"/>
+</g>
+<text x="24" y="121" font-size="19" fill="#deddf6">Students explore campuses on a map and</text>
+<text x="24" y="146" font-size="19" fill="#deddf6">compare universities side by side.</text>
+<path stroke="#3b385f" d="M24 168H456"/>
+<text x="24" y="198" fill="#ff9ed1" font-weight="bold" font-size="16" xml:space="preserve">React   /   Node.js   /   Leaflet</text>
+<path d="M438 200l15-15m-13 0h13v13" fill="none" stroke="#ff9ed1" stroke-width="2.5"/>
+</g></svg>

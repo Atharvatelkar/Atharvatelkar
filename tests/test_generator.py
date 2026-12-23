@@ -3,6 +3,7 @@ import contextlib
 import io
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -141,10 +142,31 @@ class GeneratorTests(unittest.TestCase):
 
     def test_all_project_assets_and_dashboard_are_valid_xml(self):
         assets = list((ROOT / "assets").glob("*.svg"))
-        self.assertEqual(len(assets), 4)
-        for asset in assets + [ROOT / "generated/profile-dashboard.svg"]:
+        self.assertEqual({p.stem for p in assets}, {
+            "medpath", "nirmaan-iq", "trilink", "swiggy-campus", "mock-tests", "universities"})
+        for asset in [*(ROOT / "assets").rglob("*.svg"), ROOT / "generated/profile-dashboard.svg"]:
             self.assertEqual(ET.parse(asset).getroot().tag, "{http://www.w3.org/2000/svg}svg")
-            self.assertNotIn("<script", asset.read_text())
+            self.assertNotIn("<script", asset.read_text(encoding="utf-8"))
+
+    def test_skills_have_distinct_labelled_icons(self):
+        cards = list((ROOT / "assets/skills").glob("*.svg"))
+        self.assertEqual(len(cards), 6)
+        names = set()
+        for card in cards:
+            icons = ET.parse(card).findall(".//s:g/s:g", NS)
+            self.assertEqual(len(icons), 5)
+            for icon in icons:
+                self.assertTrue(icon.find("s:path", NS).get("d"))
+                self.assertTrue(icon.findtext("s:text", namespaces=NS))
+                names.add(icon.findtext("s:title", namespaces=NS))
+        self.assertEqual(len(names), 30)
+
+    def test_readme_references_all_local_artwork(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        sources = set(re.findall(r'(?:src|srcset)="([^"]+)"', readme))
+        assets = {p.relative_to(ROOT).as_posix() for p in (ROOT / "assets").rglob("*") if p.is_file()}
+        self.assertEqual(sources, assets | {"generated/profile-dashboard.svg"})
+        self.assertIn("prefers-reduced-motion: reduce", readme)
 
 
 if __name__ == "__main__":

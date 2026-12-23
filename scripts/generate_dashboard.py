@@ -12,11 +12,12 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://api.github.com/graphql"
-NAVY, PANEL, BORDER = "#0B1628", "#14243A", "#2C3B50"
-GOLD, CREAM, MUTED = "#E8C77D", "#F4F1E9", "#A9B8CA"
-LEVELS = {"NONE": "#26364A", "FIRST_QUARTILE": "#65583C",
-          "SECOND_QUARTILE": "#9E814B", "THIRD_QUARTILE": "#C9A45D",
-          "FOURTH_QUARTILE": GOLD}
+INK, PANEL, BORDER = "#111132", "#1b1942", "#383564"
+CYAN, WHITE, MUTED = "#54e8ff", "#fffaf6", "#c5c4e5"
+ACCENTS = (CYAN, "#ffcf78", "#ff9ed1", "#66f1c6", "#cba0ff", "#ffa383")
+LEVELS = {"NONE": "#323059", "FIRST_QUARTILE": "#6855c7",
+          "SECOND_QUARTILE": "#b086ff", "THIRD_QUARTILE": "#ff8bb7",
+          "FOURTH_QUARTILE": "#ffcf78"}
 PROFILE_QUERY = """
 query Profile($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
@@ -137,7 +138,7 @@ def collect(login, token, now, api=request):
             "first": first, "last": last, "updated": now.strftime("%Y-%m-%d")}
 
 
-def txt(x, y, value, size=18, color=CREAM, weight=400, anchor="start"):
+def txt(x, y, value, size=18, color=WHITE, weight=400, anchor="start"):
     return (f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" '
             f'font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>')
 
@@ -149,39 +150,43 @@ def rect(x, y, w, h, fill, radius=10, stroke="none"):
 
 def render(data=None):
     chunks = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="514" viewBox="0 0 1000 514" role="img" aria-labelledby="title desc">',
-        '<title id="title">Atharva Telkar — GitHub activity dashboard</title>',
-        '<desc id="desc">' + escape("Actual GitHub statistics and a 365-day contribution heatmap." if data else
-                                    "Awaiting first API refresh; no values are available.") + '</desc>',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-labelledby="title desc">',
+        '<title id="title">Atharva Telkar — GitHub activity</title>',
+        '<desc id="desc">' + ("Public metrics and 365 days of contributions." if data else
+                               "Awaiting first API refresh.") + '</desc>',
         '<style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>',
-        '<g font-family="Verdana,Arial,sans-serif">',
-        rect(1, 1, 998, 512, NAVY, 22, BORDER),
-        '<path d="M0 112 H1000 M32 28 H68" stroke="#E8C77D" stroke-width="2" opacity=".7"/>',
-        '<rect class="motion" x="32" y="111" width="72" height="2" rx="1" fill="#E8C77D"><animate attributeName="x" values="32;896;32" dur="8s" repeatCount="indefinite"/></rect>',
-        '<circle class="motion" cx="835" cy="44" r="4" fill="#E8C77D"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>',
-        txt(32, 54, "GITHUB ACTIVITY", 29, CREAM, 700),
-        txt(32, 82, "Public repositories  /  Contribution history", 15, GOLD, 500),
-        txt(968, 49, "API ANALYTICS", 13, GOLD, 700, "end"),
-        txt(968, 78, f'Updated {data["updated"]} UTC' if data else "Awaiting first refresh", 13, MUTED, 400, "end"),
+        '<g font-family="Arial,sans-serif">',
+        rect(1, 1, 998, 398, INK, 20, BORDER),
     ]
-    labels = ["PUBLIC REPOS*", "STARS EARNED*", "FOLLOWERS", "CONTRIBUTIONS", "COMMITS", "PULL REQUESTS"]
+    labels = ["Public repos*", "Stars earned*", "Followers", "Contributions", "Commits", "Pull requests"]
     values = data["values"] if data else ["—"] * 6
-    for i, (label, value) in enumerate(zip(labels, values)):
-        x = 32 + i * 157
-        chunks += [rect(x, 134, 151, 91, PANEL, 10, BORDER),
-                   txt(x + 12, 156, label, 10, MUTED, 700),
-                   f'<path class="motion" d="M{x+12} 213 h127" stroke="#E8C77D" stroke-width="2" stroke-dasharray="22 105" opacity=".5"><animate attributeName="stroke-dashoffset" values="0;-127" dur="5s" begin="{i*0.35}s" repeatCount="indefinite"/></path>',
-                   txt(x + 12, 197, f"{value:,}" if isinstance(value, int) else value, 24, GOLD, 700)]
-    chunks += [txt(32, 247, "*Owned, public, non-fork repositories. Contributions, commits and PRs cover the last 365 days.", 11, MUTED),
-               rect(32, 264, 936, 209, PANEL, 12, BORDER),
-               txt(52, 291, "CONTRIBUTION HEATMAP", 13, GOLD, 700)]
+    for i, (label, value, accent) in enumerate(zip(labels, values, ACCENTS)):
+        x = 100 + i * 160
+        if i:
+            chunks.append(f'<path d="M{x-80} 28v60" stroke="{BORDER}"/>')
+        chunks.extend([
+            txt(x, 56, f"{value:,}" if isinstance(value, int) else value, 35, accent, 700, "middle"),
+            txt(x, 83, label, 17, WHITE, 400, "middle"),
+            f'<rect class="motion" x="{x-12}" y="97" width="24" height="3" fill="{accent}">'
+            f'<animate attributeName="opacity" values=".25;1;.25" dur="6s" begin="-{i}s" repeatCount="indefinite"/></rect>',
+        ])
+    chunks.extend([
+        rect(22, 119, 956, 231, PANEL, 14),
+        '<path d="M47 142h6v-6h5v6h6v5h-6v6h-5v-6h-6z" fill="#54e8ff"/>',
+        txt(76, 152, "Contribution calendar", 21, WHITE, 700),
+        txt(950, 151, f'Updated {data["updated"]} UTC' if data else "Awaiting first refresh", 15, MUTED, 400, "end"),
+        '<path class="motion" d="M22 121H978" stroke="#b086ff" stroke-dasharray="80 876" opacity=".5">'
+        '<animate attributeName="stroke-dashoffset" values="80;-876" dur="16s" repeatCount="indefinite"/></path>',
+        '<circle class="motion" cx="755" cy="145" r="4" fill="#66f1c6">'
+        '<animate attributeName="opacity" values=".3;1;.3" dur="4s" repeatCount="indefinite"/></circle>',
+    ])
     if data:
         first, last = data["first"], data["last"]
         sunday = first - timedelta(days=(first.weekday()+1)%7)
         count_weeks = (last - sunday).days // 7 + 1
-        x0, y0, step = 110, 332, 15.2
+        x0, y0, step = 102, 196, 16
         for row, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
-            chunks.append(txt(52, y0 + row*step+10, label, 10, MUTED))
+            chunks.append(txt(52, y0 + row*step+11, label, 14, MUTED))
         previous_month = None
         last_label_x = -100
         for col in range(count_weeks):
@@ -190,7 +195,7 @@ def render(data=None):
             month = (month_date.year, month_date.month)
             x = x0 + col*step
             if month != previous_month and x-last_label_x > 40:
-                chunks.append(txt(x, 320, month_date.strftime("%b"), 10, MUTED))
+                chunks.append(txt(x, 184, month_date.strftime("%b"), 14, MUTED))
                 previous_month, last_label_x = month, x
             for row in range(7):
                 day = week_start + timedelta(days=row)
@@ -198,20 +203,18 @@ def render(data=None):
                     continue
                 count, level = data["days"][day]
                 y = y0 + row*step
-                chunks.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="12" height="12" rx="2" fill="{LEVELS[level]}"><title>{day.isoformat()}: {count} contributions</title></rect>')
+                chunks.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="13" height="13" rx="2" fill="{LEVELS[level]}"><title>{day.isoformat()}: {count} contributions</title></rect>')
         # Decorative traveling outline; actual contribution colors/counts never change.
-        chunks.append(f'<rect class="motion" x="{x0-2}" y="{y0-2}" width="16" height="107" rx="4" fill="none" stroke="#E8C77D" stroke-width="1.2" opacity=".75"><animate attributeName="x" values="{x0-2};{x0+(count_weeks-1)*step-2:.1f};{x0-2}" dur="12s" repeatCount="indefinite"/></rect>')
-        chunks.append(txt(52, 452, f"{first:%d %b %Y} – {last:%d %b %Y}", 11, MUTED))
-        chunks.append(txt(757, 452, "Less", 10, MUTED))
+        chunks.append(f'<rect class="motion" x="{x0-2}" y="{y0-2}" width="17" height="113" rx="4" fill="none" stroke="#54e8ff" stroke-width="1.2" opacity=".75"><animate attributeName="x" values="{x0-2};{x0+(count_weeks-1)*step-2:.1f};{x0-2}" dur="12s" repeatCount="indefinite"/></rect>')
+        chunks.append(txt(52, 331, f"{first:%d %b %Y} – {last:%d %b %Y}", 14, MUTED))
+        chunks.append(txt(780, 331, "Less", 14, MUTED))
         for j, color in enumerate(LEVELS.values()):
-            chunks.append(rect(792+j*17, 440, 13, 13, color, 2))
-        chunks.append(txt(884, 452, "More", 10, MUTED))
+            chunks.append(rect(820+j*17, 319, 13, 13, color, 2))
+        chunks.append(txt(910, 331, "More", 14, MUTED))
     else:
-        chunks.append('<rect class="motion" x="438" y="417" width="24" height="2" rx="1" fill="#E8C77D"><animate attributeName="x" values="438;538;438" dur="4s" repeatCount="indefinite"/></rect>')
-        chunks.extend([txt(500, 371, "Live data appears after the first successful GitHub Actions run.", 16, CREAM, 500, "middle"),
-                       txt(500, 400, "No placeholder counts or simulated contribution cells.", 12, MUTED, 400, "middle")])
-    chunks += [txt(32, 494, "SOURCE: GITHUB GRAPHQL API  •  Visibility follows the API token and GitHub profile settings.", 10, MUTED),
-               '</g></svg>']
+        chunks.append(txt(500, 255, "The calendar will appear after the first successful refresh.", 18, MUTED, 400, "middle"))
+    chunks += [txt(500, 380, "*Owned public repositories, excluding forks. Contributions, commits and pull requests cover 365 days.",
+                   15, MUTED, 400, "middle"), '</g></svg>']
     return "\n".join(chunks) + "\n"
 
 

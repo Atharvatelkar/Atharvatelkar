@@ -1,65 +1,51 @@
-<div align="center">
-
+<p align="center">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-still.png">
-  <img src="assets/profile-motion.gif" alt="Atharva Telkar — A builder by skill. A strategist by mindset. Technology, business and finance." width="100%">
+  <img src="assets/profile-motion.gif" alt="Atharva Telkar — Full-stack developer. A developer and a cat watch the city light up at sunset." width="100%">
 </picture>
+</p>
 
-[Explore my repositories](https://github.com/Atharvatelkar?tab=repositories) · [GitHub profile](https://github.com/Atharvatelkar)
+I built [**MedPath**](https://github.com/Atharvatelkar/medpath) from scratch and sold it to **Vidyarthi Mitra**. It brings fees, seat counts, and admission cutoffs together so students can compare medical colleges.
 
-<img src="generated/profile-dashboard.svg" alt="GitHub activity dashboard with public repository count, stars, followers, contributions, commits, pull requests, and a 365-day activity calendar" width="100%">
+During my internship at Vidyarthi Mitra, I worked on university search and online exams. Outside code, I’m interested in product strategy, business models, and financial markets.
 
-</div>
+<p align="center">
+  <a href="#skills--tools"><strong>Skills</strong></a> &nbsp;·&nbsp; <a href="#selected-work"><strong>Projects</strong></a> &nbsp;·&nbsp; <a href="#github-activity"><strong>Activity</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Atharvatelkar?tab=repositories"><strong>Repos ↗</strong></a>
+</p>
 
-## Beyond the code
+## Skills & tools
 
-I am interested in the intersection of technology, business and execution. I enjoy building practical products while thinking about the problem they solve, how they operate, and the value they create.
-
-- **Technology:** Full-stack development, AI-enabled products and automation.
-- **Business:** Product strategy, operations, business models and customer value.
-- **Finance:** Financial markets, business economics and analytical decision-making.
+<p align="center">
+  <img src="assets/skills/languages.svg" width="398" alt="Languages — JavaScript, TypeScript, Python, HTML5, CSS">
+  <img src="assets/skills/frontend.svg" width="398" alt="Frontend — React, Tailwind CSS, Vite, React Router, Radix UI">
+  <img src="assets/skills/backend.svg" width="398" alt="Backend and APIs — Node.js, Express, FastAPI, Flask, Model Context Protocol">
+  <img src="assets/skills/data.svg" width="398" alt="Databases and storage — MongoDB, PostgreSQL, Redis, Supabase, Mongoose">
+  <img src="assets/skills/analysis.svg" width="398" alt="Data analysis and maps — OpenCV, NumPy, pandas, Leaflet, Google Maps">
+  <img src="assets/skills/delivery.svg" width="398" alt="Testing and deployment — Git, Jest, Docker, GitHub Actions, Vercel">
+</p>
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/swiggy-campus.svg" alt="Swiggy Campus — Hackathon project: AI-assisted campus food ordering, queue management, vendor operations and MCP integration." width="100%">
-</td>
-<td width="50%" valign="top">
-<img src="assets/medpath.svg" alt="MedPath — Independently developed medical education platform with data management, search and admin workflows." width="100%">
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/nirmaan-iq.svg" alt="Nirmaan IQ — SIH prototype for satellite and GIS-based monitoring of suspected unauthorized construction, with human verification." width="100%">
-</td>
-<td width="50%" valign="top">
-<img src="assets/trilink.svg" alt="TRILINK — Hackathon prototype exploring AI-assisted recruitment and career discovery." width="100%">
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Atharvatelkar/medpath"><img src="assets/medpath.svg" width="398" alt="MedPath — Medical college search and NEET cutoff comparisons"></a>
+  <a href="https://github.com/Atharvatelkar/nirmaan-iq"><img src="assets/nirmaan-iq.svg" width="398" alt="Nirmaan IQ — Satellite image analysis for construction monitoring, a Smart India Hackathon prototype"></a>
+  <a href="https://github.com/Atharvatelkar/AI-Mock-Test-Platform"><img src="assets/mock-tests.svg" width="398" alt="AI Mock Tests — OCR, timed exams and performance analytics, built with the Vidyarthi Mitra team"></a>
+  <a href="https://github.com/Atharvatelkar/trilink-recruitment-platform"><img src="assets/trilink.svg" width="398" alt="TRILINK — Skill matching and applicant tracking, a hackathon prototype"></a>
+  <a href="https://github.com/Atharvatelkar/University-Discovery-Platform"><img src="assets/universities.svg" width="398" alt="University Discovery — Campus maps and university comparisons, built with the Vidyarthi Mitra team"></a>
+  <img src="assets/swiggy-campus.svg" width="398" alt="Swiggy Campus — Independent campus food ordering concept with AI and MCP integration">
+</p>
 
-- **Swiggy Campus:** Independent hackathon concept, not an official Swiggy product.
-- **MedPath:** Independently developed and later sold to a company; source sharing is subject to ownership and permission.
-- **Nirmaan IQ and TRILINK:** Hackathon prototypes, not production systems.
+MedPath links to my portfolio edition. Swiggy Campus is an independent concept with no affiliation to Swiggy.
 
-## Tools & interests
+## GitHub activity
 
-![JavaScript](https://img.shields.io/badge/JavaScript-14243A?style=flat-square&logo=javascript&logoColor=E8C77D)
-![Python](https://img.shields.io/badge/Python-14243A?style=flat-square&logo=python&logoColor=E8C77D)
-![React](https://img.shields.io/badge/React-14243A?style=flat-square&logo=react&logoColor=E8C77D)
-![Node.js](https://img.shields.io/badge/Node.js-14243A?style=flat-square&logo=nodedotjs&logoColor=E8C77D)
-![MongoDB](https://img.shields.io/badge/MongoDB-14243A?style=flat-square&logo=mongodb&logoColor=E8C77D)
-![Git](https://img.shields.io/badge/Git-14243A?style=flat-square&logo=git&logoColor=E8C77D)
-![AI & MCP](https://img.shields.io/badge/AI_%26_MCP-14243A?style=flat-square&logoColor=E8C77D)
+<p align="center">
+<img src="generated/profile-dashboard.svg" width="100%" alt="Public repositories, stars, followers, contributions, commits, pull requests and a 365-day contribution calendar">
+</p>
 
-<div align="center">
+<p align="center">
+  <strong>Open to collaborating on education, mapping, and AI projects.</strong><br>
+  <a href="https://github.com/Atharvatelkar?tab=repositories">Explore all repositories ↗</a>
+</p>
 
-**Think business. Build products. Create value.**
-
-Open to learning, building and collaborating.
-
-</div>
-
-<!-- Profile maintenance instructions: SETUP.md -->
+<img src="assets/city/night-train.svg" alt="" width="100%">

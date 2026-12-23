@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 112" width="1000" height="112">
+<title>Night train across the bay</title>
+<style>@media (prefers-reduced-motion: reduce) { .motion { display:none } }</style>
+<defs>
+  <linearGradient id="dusk" x2="0" y2="1">
+    <stop stop-color="#14143e"/><stop offset=".48" stop-color="#593489"/>
+    <stop offset=".78" stop-color="#fa8292"/><stop offset="1" stop-color="#211343"/>
+  </linearGradient>
+  <pattern id="windows" width="12" height="16" patternUnits="userSpaceOnUse">
+    <rect width="12" height="16" fill="#1c194f"/>
+    <path fill="#9482ff" d="M2 0h3v3H2zM8 8h2v3H8z"/>
+    <path fill="#ffb991" d="M8 0h2v3H8z"/>
+  </pattern>
+  <pattern id="bridge" width="76" height="22" patternUnits="userSpaceOnUse">
+    <path fill="#0c0c2a" d="M0 0h76v7H49v3h-4v4h-3v8h-8v-8h-3v-4h-4V7H0z"/>
+    <path fill="#ffa58c" d="M18 1h2v2h-2zM57 1h2v2h-2z"/>
+  </pattern>
+  <g id="car">
+    <path fill="#25205b" d="M0 10V1h62v9z"/>
+    <path fill="#e1d9ff" d="M0 0h62v2H0z"/>
+    <path fill="#ff8eaa" d="M0 8h62v2H0z"/>
+    <path stroke="#66e7ff" stroke-width="3" stroke-dasharray="4 3" d="M4 5h56"/>
+  </g>
+  <path id="star" fill="#fff5cc" d="M0-3h2v3h3v2H2v3H0V2h-3V0h3z"/>
+</defs>
+<rect width="1000" height="112" rx="10" fill="url(#dusk)"/>
+<path fill="#fff0c7" d="M774 12h-8v3h-5v5h-3v14h3v5h5v3h14v-3h5v-5h-11v-3h-5v-5h-2v-8h3v-3h4z"/>
+<path stroke="#fce1ea" stroke-width="2" stroke-dasharray="2 113 2 62 2 27" d="M10 18H990M60 41H944"/>
+<g class="motion">
+  <use xlink:href="#star" x="260" y="24"/><use xlink:href="#star" x="39" y="31"/>
+  <use xlink:href="#star" x="597" y="15"/><use xlink:href="#star" x="419" y="49"/>
+  <use xlink:href="#star" x="883" y="23"/>
+  <animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/>
+</g>
+<path fill="#493878" d="M0 51H61V21h27v25h20v17h22V36h15v-8h11v24h39v15h16V42h27v14h45V36h18v33h11V52h17v12h32v9h20V54h23v12h35V43h21v17h30v16h45V49h20v20h20V56h25v12h67V40h24v26h59V55h37v12h26V34h31v21h47V43h30V24h20v34h27V45h32v43H0z"/>
+<path fill="url(#windows)" d="M0 67h21V48h24v11h33V35h20v39h38V56h35V39h15V19h3v20h9v39h53V61h20v14h35v-9h24v13h41v-7h18v13h206V71h24V55h23v27h44V61h30V50h24v35h35V66h20V48h18v18h23V30h12V14h3v16h10v44h41V62h47V38h22v17h19v36H0z"/>
+<g class="motion" transform="translate(280 77)">
+  <use xlink:href="#car"/><use xlink:href="#car" x="64"/><use xlink:href="#car" x="128"/>
+  <path fill="#e4efff" d="M192 0h8l12 10h-20z"/><path fill="#ffcb86" d="M212 7l34-5v8h-34z" opacity=".55"/>
+  <animateTransform attributeName="transform" type="translate" values="-250 77;1020 77" begin="-6s" dur="19s" repeatCount="indefinite"/>
+</g>
+<path fill="url(#bridge)" d="M0 88h1000v24H0z"/>
+<path fill="#0c0c2a" d="M0 78h52V64h39v32h121v16H10L0 102zM870 94h53V79h40V69h37v33l-10 10H870z"/>
+</svg>
