@@ -39,7 +39,7 @@ I am interested in the intersection of technology, business and execution. I enj
   <img src="assets/swiggy-campus.svg" width="398" alt="Swiggy Campus — Independent campus food ordering concept with AI and MCP integration">
 </p>
 
-MedPath links to my portfolio edition. Swiggy Campus is an independent concept with no affiliation to Swiggy.
+I build tools that help people weigh their options, from comparing colleges to finding jobs that match their skills.
 
 ## GitHub activity
 
