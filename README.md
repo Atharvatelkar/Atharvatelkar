@@ -5,9 +5,13 @@
 </picture>
 </p>
 
-I built [**MedPath**](https://github.com/Atharvatelkar/medpath) from scratch and sold it to **Vidyarthi Mitra**. It brings fees, seat counts, and admission cutoffs together so students can compare medical colleges.
+## Beyond the code
 
-During my internship at Vidyarthi Mitra, I worked on university search and online exams. Outside code, I’m interested in product strategy, business models, and financial markets.
+I am interested in the intersection of technology, business and execution. I enjoy building practical products while thinking about the problem they solve, how they operate, and the value they create.
+
+- **Technology:** Full-stack development, AI-enabled products and automation.
+- **Business:** Product strategy, operations, business models and customer value.
+- **Finance:** Financial markets, business economics and analytical decision-making.
 
 <p align="center">
   <a href="#skills--tools"><strong>Skills</strong></a> &nbsp;·&nbsp; <a href="#selected-work"><strong>Projects</strong></a> &nbsp;·&nbsp; <a href="#github-activity"><strong>Activity</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Atharvatelkar?tab=repositories"><strong>Repos ↗</strong></a>
