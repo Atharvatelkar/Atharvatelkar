@@ -1,10 +1,9 @@
 <div align="center">
 
-# Atharva Telkar
-
-**A builder by skill. A strategist by mindset.**
-
-Technology · Business Strategy · Product Thinking · Finance
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-still.png">
+  <img src="assets/profile-motion.gif" alt="Atharva Telkar — A builder by skill. A strategist by mindset. Technology, business and finance." width="100%">
+</picture>
 
 [Explore my repositories](https://github.com/Atharvatelkar?tab=repositories) · [GitHub profile](https://github.com/Atharvatelkar)
 

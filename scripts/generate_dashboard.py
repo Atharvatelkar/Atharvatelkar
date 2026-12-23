@@ -153,12 +153,15 @@ def render(data=None):
         '<title id="title">Atharva Telkar — GitHub activity dashboard</title>',
         '<desc id="desc">' + escape("Actual GitHub statistics and a 365-day contribution heatmap." if data else
                                     "Awaiting first API refresh; no values are available.") + '</desc>',
+        '<style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>',
         '<g font-family="Verdana,Arial,sans-serif">',
         rect(1, 1, 998, 512, NAVY, 22, BORDER),
         '<path d="M0 112 H1000 M32 28 H68" stroke="#E8C77D" stroke-width="2" opacity=".7"/>',
-        txt(32, 54, "ATHARVA TELKAR", 29, CREAM, 700),
-        txt(32, 82, "Technology  /  Strategy  /  Execution", 15, GOLD, 500),
-        txt(968, 49, "GITHUB ACTIVITY", 13, GOLD, 700, "end"),
+        '<rect class="motion" x="32" y="111" width="72" height="2" rx="1" fill="#E8C77D"><animate attributeName="x" values="32;896;32" dur="8s" repeatCount="indefinite"/></rect>',
+        '<circle class="motion" cx="835" cy="44" r="4" fill="#E8C77D"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>',
+        txt(32, 54, "GITHUB ACTIVITY", 29, CREAM, 700),
+        txt(32, 82, "Public repositories  /  Contribution history", 15, GOLD, 500),
+        txt(968, 49, "API ANALYTICS", 13, GOLD, 700, "end"),
         txt(968, 78, f'Updated {data["updated"]} UTC' if data else "Awaiting first refresh", 13, MUTED, 400, "end"),
     ]
     labels = ["PUBLIC REPOS*", "STARS EARNED*", "FOLLOWERS", "CONTRIBUTIONS", "COMMITS", "PULL REQUESTS"]
@@ -167,6 +170,7 @@ def render(data=None):
         x = 32 + i * 157
         chunks += [rect(x, 134, 151, 91, PANEL, 10, BORDER),
                    txt(x + 12, 156, label, 10, MUTED, 700),
+                   f'<path class="motion" d="M{x+12} 213 h127" stroke="#E8C77D" stroke-width="2" stroke-dasharray="22 105" opacity=".5"><animate attributeName="stroke-dashoffset" values="0;-127" dur="5s" begin="{i*0.35}s" repeatCount="indefinite"/></path>',
                    txt(x + 12, 197, f"{value:,}" if isinstance(value, int) else value, 24, GOLD, 700)]
     chunks += [txt(32, 247, "*Owned, public, non-fork repositories. Contributions, commits and PRs cover the last 365 days.", 11, MUTED),
                rect(32, 264, 936, 209, PANEL, 12, BORDER),
@@ -195,12 +199,15 @@ def render(data=None):
                 count, level = data["days"][day]
                 y = y0 + row*step
                 chunks.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="12" height="12" rx="2" fill="{LEVELS[level]}"><title>{day.isoformat()}: {count} contributions</title></rect>')
+        # Decorative traveling outline; actual contribution colors/counts never change.
+        chunks.append(f'<rect class="motion" x="{x0-2}" y="{y0-2}" width="16" height="107" rx="4" fill="none" stroke="#E8C77D" stroke-width="1.2" opacity=".75"><animate attributeName="x" values="{x0-2};{x0+(count_weeks-1)*step-2:.1f};{x0-2}" dur="12s" repeatCount="indefinite"/></rect>')
         chunks.append(txt(52, 452, f"{first:%d %b %Y} – {last:%d %b %Y}", 11, MUTED))
         chunks.append(txt(757, 452, "Less", 10, MUTED))
         for j, color in enumerate(LEVELS.values()):
             chunks.append(rect(792+j*17, 440, 13, 13, color, 2))
         chunks.append(txt(884, 452, "More", 10, MUTED))
     else:
+        chunks.append('<rect class="motion" x="438" y="417" width="24" height="2" rx="1" fill="#E8C77D"><animate attributeName="x" values="438;538;438" dur="4s" repeatCount="indefinite"/></rect>')
         chunks.extend([txt(500, 371, "Live data appears after the first successful GitHub Actions run.", 16, CREAM, 500, "middle"),
                        txt(500, 400, "No placeholder counts or simulated contribution cells.", 12, MUTED, 400, "middle")])
     chunks += [txt(32, 494, "SOURCE: GITHUB GRAPHQL API  •  Visibility follows the API token and GitHub profile settings.", 10, MUTED),

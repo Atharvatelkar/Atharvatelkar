@@ -13,3 +13,10 @@ Re-run the automated tests with:
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+## Motion edition validation
+
+- 11 automated tests pass, including the new motion-preservation test on refreshed dashboard SVGs and all project cards.
+- The GIF contains 80 distinct timeline frames, loops indefinitely, and runs for 9.6 seconds per cycle. Frames at different times were decoded, compared, and visually inspected.
+- Native SVG animations are present in the regenerated SVG and project cards; XML and existing API fixture checks pass.
+- The local Chromium executable was unavailable, so live browser/GitHub rendering of the SVG animations was not verified. The banner GIF has been validated directly.

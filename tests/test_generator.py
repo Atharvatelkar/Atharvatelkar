@@ -130,6 +130,15 @@ class GeneratorTests(unittest.TestCase):
             self.assertEqual(len(ET.parse(path).getroot().findall(".//s:rect/s:title", NS)), 365)
             self.assertFalse(path.with_suffix(".svg.tmp").exists())
 
+    def test_motion_survives_api_refresh_without_altering_cells(self):
+        root = ET.fromstring(gen.render(gen.collect("Atharvatelkar", "test", NOW, fixture)))
+        animations = root.findall(".//s:animate", NS)
+        self.assertGreaterEqual(len(animations), 9)
+        self.assertTrue(any(a.get("dur") == "12s" for a in animations))
+        self.assertEqual(len(root.findall(".//s:rect/s:title", NS)), 365)
+        for p in (ROOT / "assets").glob("*.svg"):
+            self.assertTrue(ET.parse(p).getroot().findall(".//s:animate", NS))
+
     def test_all_project_assets_and_dashboard_are_valid_xml(self):
         assets = list((ROOT / "assets").glob("*.svg"))
         self.assertEqual(len(assets), 4)
