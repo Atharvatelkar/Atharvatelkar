@@ -30,14 +30,13 @@
 <rect x="22" y="119" width="956" height="231" rx="14" fill="#1b1942" stroke="none"/>
 <path d="M47 142h6v-6h5v6h6v5h-6v6h-5v-6h-6z" fill="#54e8ff"/>
 <text x="76" y="152" fill="#fffaf6" font-size="21" font-weight="700" text-anchor="start">Contribution calendar</text>
-<text x="950" y="151" fill="#c5c4e5" font-size="15" font-weight="400" text-anchor="end">Updated 2026-12-24 UTC</text>
+<text x="950" y="151" fill="#c5c4e5" font-size="15" font-weight="400" text-anchor="end">Updated 2026-12-25 UTC</text>
 <path class="motion" d="M22 121H978" stroke="#b086ff" stroke-dasharray="80 876" opacity=".5"><animate attributeName="stroke-dashoffset" values="80;-876" dur="16s" repeatCount="indefinite"/></path>
 <circle class="motion" cx="755" cy="145" r="4" fill="#66f1c6"><animate attributeName="opacity" values=".3;1;.3" dur="4s" repeatCount="indefinite"/></circle>
 <text x="52" y="223" fill="#c5c4e5" font-size="14" font-weight="400" text-anchor="start">Mon</text>
 <text x="52" y="255" fill="#c5c4e5" font-size="14" font-weight="400" text-anchor="start">Wed</text>
 <text x="52" y="287" fill="#c5c4e5" font-size="14" font-weight="400" text-anchor="start">Fri</text>
 <text x="102" y="184" fill="#c5c4e5" font-size="14" font-weight="400" text-anchor="start">Dec</text>
-<rect x="102.0" y="260.0" width="13" height="13" rx="2" fill="#323059"><title>2025-12-25: 0 contributions</title></rect>
 <rect x="102.0" y="276.0" width="13" height="13" rx="2" fill="#323059"><title>2025-12-26: 0 contributions</title></rect>
 <rect x="102.0" y="292.0" width="13" height="13" rx="2" fill="#323059"><title>2025-12-27: 0 contributions</title></rect>
 <rect x="118.0" y="196.0" width="13" height="13" rx="2" fill="#323059"><title>2025-12-28: 0 contributions</title></rect>
@@ -414,8 +413,9 @@
 <rect x="934.0" y="228.0" width="13" height="13" rx="2" fill="#6855c7"><title>2026-12-22: 8 contributions</title></rect>
 <rect x="934.0" y="244.0" width="13" height="13" rx="2" fill="#6855c7"><title>2026-12-23: 6 contributions</title></rect>
 <rect x="934.0" y="260.0" width="13" height="13" rx="2" fill="#323059"><title>2026-12-24: 0 contributions</title></rect>
+<rect x="934.0" y="276.0" width="13" height="13" rx="2" fill="#323059"><title>2026-12-25: 0 contributions</title></rect>
 <rect class="motion" x="100" y="194" width="17" height="113" rx="4" fill="none" stroke="#54e8ff" stroke-width="1.2" opacity=".75"><animate attributeName="x" values="100;932.0;100" dur="12s" repeatCount="indefinite"/></rect>
-<text x="52" y="331" fill="#c5c4e5" font-size="14" font-weight="400" text-anchor="start">25 Dec 2025 – 24 Dec 2026</text>
+<text x="52" y="331" fill="#c5c4e5" font-size="14" font-weight="400" text-anchor="start">26 Dec 2025 – 25 Dec 2026</text>
 <text x="780" y="331" fill="#c5c4e5" font-size="14" font-weight="400" text-anchor="start">Less</text>
 <rect x="820" y="319" width="13" height="13" rx="2" fill="#323059" stroke="none"/>
 <rect x="837" y="319" width="13" height="13" rx="2" fill="#6855c7" stroke="none"/>
